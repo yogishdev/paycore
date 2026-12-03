@@ -66,7 +66,7 @@ jobs:
           echo "Application Version: $VERSION"
 
       - name: Build Common Module
-        run: ./gradlew :paycore-common:build
+        run: ./gradlew :common:build
 
       - name: Build Edge Module
         run: ./gradlew :${MODULE_NAME}:build
