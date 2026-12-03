@@ -19,3 +19,9 @@ tasks.named('bootJar') {
 tasks.named('jar') {
     enabled = false
 }
+
+tasks.register('printVersion') {
+    doLast {
+        println project.version
+    }
+}

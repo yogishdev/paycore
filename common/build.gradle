@@ -1,0 +1,43 @@
+
+
+
+
+
+
+plugins {
+    id 'java-library'
+}
+
+
+dependencies {
+
+    // Spring Boot
+    api 'org.springframework.boot:spring-boot-starter'
+
+    // Spring Boot auto-configuration
+    implementation 'org.springframework.boot:spring-boot-autoconfigure'
+
+    // Spring MVC - filters, interceptors, exception handlers
+    api 'org.springframework:spring-web'
+    api 'org.springframework:spring-webmvc'
+
+    // Servlet API
+    compileOnly 'jakarta.servlet:jakarta.servlet-api'
+
+    // Validation
+    api 'org.springframework.boot:spring-boot-starter-validation'
+
+    // Jackson
+    api 'com.fasterxml.jackson.core:jackson-databind'
+
+    // Lombok
+    compileOnly 'org.projectlombok:lombok'
+    annotationProcessor 'org.projectlombok:lombok'
+
+    // Configuration properties metadata
+    annotationProcessor 'org.springframework.boot:spring-boot-configuration-processor'
+
+    // Testing
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}

@@ -1,6 +1,4 @@
 rootProject.name = 'paycore'
 
-include 'paycore-edge'
-include 'library'
-
-include 'paycore-edge'
+include 'edge'
+include 'common'
