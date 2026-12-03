@@ -71,6 +71,12 @@ jobs:
       - name: Build Edge Module
         run: ./gradlew :${MODULE_NAME}:build
 
+      - name: Debug Generated JARs
+        run: |
+          pwd
+          ls -lah
+          find . -type f -name "*.jar"
+
       - name: Upload Executable JAR
         uses: actions/upload-artifact@v4
         with:
