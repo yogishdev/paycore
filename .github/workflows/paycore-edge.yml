@@ -117,8 +117,15 @@ jobs:
       - name: Download Executable JAR
         uses: actions/download-artifact@v4
         with:
-          name: ${{ env.MODULE_NAME }}-jar
+          name: ${{ env.ARTIFACT_NAME }}-jar
           path: ${{ env.MODULE_NAME }}/build/libs/
+
+      - name: Verify Downloaded JAR
+        run: |
+          pwd
+          ls -lah edge/build/libs/
+          cat .dockerignore
+          test -f "edge/build/libs/paycore-edge-${APP_VERSION}.jar"
 
       - name: Generate Docker Image Name
         id: image

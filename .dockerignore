@@ -6,6 +6,6 @@
 **/src/
 **/build/
 
-!paycore-edge/build/
-!paycore-edge/build/libs/
-!paycore-edge/build/libs/*.jar
+!edge/build/
+!edge/build/libs/
+!edge/build/libs/paycore-edge-*.jar
