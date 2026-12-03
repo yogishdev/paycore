@@ -4,7 +4,7 @@ name: PayCore Edge CI/CD
 on:
   push:
     branches:
-      - main
+      - Develop
     paths:
       - 'edge/**'
       - 'common/**'
