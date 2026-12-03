@@ -30,6 +30,7 @@ env:
   REGISTRY: ghcr.io
   MODULE_NAME: edge
   JAVA_VERSION: '21'
+  ARTIFACT_NAME: paycore-edge
 
 jobs:
 
@@ -81,7 +82,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: ${{ env.MODULE_NAME }}-jar
-          path: ${{ env.MODULE_NAME }}/build/libs/${{ env.MODULE_NAME }}-${{ steps.version.outputs.version }}.jar
+          path: ${{ env.MODULE_NAME }}/build/libs/${{ env.ARTIFACT_NAME }}-${{ steps.version.outputs.version }}.jar
           if-no-files-found: error
           retention-days: 7
 
