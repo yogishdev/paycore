@@ -81,7 +81,7 @@ jobs:
       - name: Upload Executable JAR
         uses: actions/upload-artifact@v4
         with:
-          name: ${{ env.MODULE_NAME }}-jar
+          name: ${{ env.ARTIFACT_NAME }}-jar
           path: ${{ env.MODULE_NAME }}/build/libs/${{ env.ARTIFACT_NAME }}-${{ steps.version.outputs.version }}.jar
           if-no-files-found: error
           retention-days: 7
